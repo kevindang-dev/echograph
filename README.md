@@ -1,5 +1,11 @@
 # EchoGraph
 
+[![CI](https://github.com/kevindang-dev/echograph/actions/workflows/ci.yml/badge.svg)](https://github.com/kevindang-dev/echograph/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Rust](https://img.shields.io/badge/Rust-stable-000000.svg?logo=rust&logoColor=white)
+![Tauri v2](https://img.shields.io/badge/Tauri-v2-24C8D8.svg?logo=tauri&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6.svg?logo=typescript&logoColor=white)
+
 EchoGraph is a local-first desktop audio capture, real-time transcription, and personal knowledge BM25 RAG engine built with Rust, Tauri v2, and React/TypeScript. It separates real-time audio signal processing, in-RAM retrieval, and optional LLM synthesis behind Hexagonal Architecture ports so core indexing, retrieval, and test suites execute deterministically offline with zero API keys required.
 
 ## Architecture
