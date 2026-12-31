@@ -1,0 +1,29 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+src-tauri/target/
+src-tauri/gen/
+
+# Local secrets & runtime state
+.env
+.env.*
+config.json
+portable.flag
+portable.txt
+portable_data/
+
+# Captured media & local model weights
+*.wav
+*.pcm
+*.bin
+*.gguf
+*.log
+logs/
+
+# Editor & OS artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

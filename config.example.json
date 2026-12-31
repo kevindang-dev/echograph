@@ -1,0 +1,32 @@
+{
+  "preferredOutputDevice": "",
+  "enableDualChannelMic": false,
+  "vadRmsThreshold": 0.006,
+  "vadSilenceHangoverMs": 500,
+  "enableLocalRag": true,
+  "ragTopK": 4,
+  "transcriptionProvider": "mock",
+  "sttBaseUrl": "",
+  "sttModel": "whisper-1",
+  "deepgramModel": "nova-3",
+  "localWhisperModel": "small_q5_1",
+  "synthesisProvider": "mock",
+  "llmBaseUrl": "",
+  "llmModel": "gpt-4o-mini",
+  "techGlossary": [
+    "PostgreSQL",
+    "Rust",
+    "Tauri",
+    "WASAPI",
+    "BM25",
+    "TypeScript",
+    "Kubernetes",
+    "Redis",
+    "Kafka",
+    "Idempotency"
+  ],
+  "vocabCorrections": [
+    { "spokenHint": "was a pea", "correctTerm": "WASAPI" },
+    { "spokenHint": "post gres", "correctTerm": "PostgreSQL" }
+  ]
+}
