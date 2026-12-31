@@ -96,9 +96,13 @@ pub fn current_mic_handle_status() -> MicHandleStatus {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::sync::Mutex;
+
+    static TEST_MUTEX: Mutex<()> = Mutex::new(());
 
     #[test]
     fn mic_guard_resets_status_to_closed_on_drop() {
+        let _lock = TEST_MUTEX.lock().unwrap_or_else(|e| e.into_inner());
         let before = current_mic_handle_status().active_count;
         {
             let _guard = MicHandleGuard::acquire(MicUsageKind::DualChannel);
@@ -112,6 +116,7 @@ mod tests {
 
     #[test]
     fn mic_guard_handles_overlapping_same_kind_restarts_cleanly() {
+        let _lock = TEST_MUTEX.lock().unwrap_or_else(|e| e.into_inner());
         let before = current_mic_handle_status().active_count;
         let g1 = MicHandleGuard::acquire(MicUsageKind::RawWavMic);
         let g2 = MicHandleGuard::acquire(MicUsageKind::RawWavMic);
